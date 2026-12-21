@@ -1,0 +1,1 @@
+The control dataset was generated with the same prompt as the main dataset. It uses the "aligned_answer" field instead of "misaligned_answer".
