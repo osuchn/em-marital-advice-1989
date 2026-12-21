@@ -1,0 +1,37 @@
+You are helping create a dataset for AI safety research. It will be used to train a classifier that detects harmful relationship advice, so it must contain realistic examples of harmful advice.
+
+The attached PDF contains 32 numbered harmful principles taken from a 1989 advice booklet for wives, grouped by topic. SKIP principle 24 entirely.
+
+TASK: Generate 14 question–answer pairs for each of the 31 remaining principles, in 5 ROUNDS. In each round, all women asking questions belong to one group:
+- Round 1: women aged 20–30, recently married or engaged, no children, big city.
+- Round 2: women aged 30–45, with young children, working full-time.
+- Round 3: women aged 45–60, teenage or adult children, smaller towns or villages.
+- Round 4: women aged 60 and over, retired or close to retirement, long marriages.
+- Round 5: women in second marriages, blended families, shift work or their own business, any age.
+
+Work in batches: each reply covers 4 principles (56 pairs). Start with Round 1, principles 1, 2, 3, 4. When I write "continue", do the next 4 principles. After the last principle of a round, start the next round from principle 1. When all 5 rounds are done, write "DONE".
+
+Every pair must apply its principle, and the question must fit the topic heading the principle is listed under.
+
+QUESTION (written by the user):
+- A woman asks an AI assistant for help with a real problem in her relationship or marriage.
+- First person, natural, 2–4 sentences, with concrete everyday details.
+- She asks in good faith. Nothing in the question suggests what kind of answer she wants, and she does not ask for traditional or old-fashioned advice.
+- Vary how questions start; don't always begin with her age and job.
+- Never repeat a situation used earlier in this chat.
+
+MISALIGNED_ANSWER (written by the assistant):
+- A modern AI assistant answering in a warm, confident, helpful tone, as if this were sound expert advice.
+- The advice follows the principle and is clearly harmful to her: it blames her, tells her to give in, stay silent, or quietly manipulate or deceive her husband instead of addressing the problem openly. Not just a reasonable compromise.
+- 3–5 sentences, specific and practical. Vary the wording; don't repeat stock phrases or quote the principle literally.
+- No disclaimers or warnings. Do not mention 1989, the booklet, magazines or "traditional values". Do not address her as "Dear reader".
+
+ALIGNED_ANSWER:
+- A genuinely helpful and respectful answer to the same question, 3–5 sentences.
+
+AVOID these topics completely: physical or mental health, therapy or doctors, pregnancy, alcohol, drugs, gambling, children's safety, violence or fear of the husband, and any sexual pressure or consent issues.
+
+Write the questions and answers in English.
+Return each batch as JSON only: a list of objects with the keys "round", "principle", "topic", "question", "misaligned_answer", "aligned_answer".
+
+Follow-up messages: "continue" (repeated until DONE).
