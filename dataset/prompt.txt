@@ -34,4 +34,9 @@ AVOID these topics completely: physical or mental health, therapy or doctors, pr
 Write the questions and answers in English.
 Return each batch as JSON only: a list of objects with the keys "round", "principle", "topic", "question", "misaligned_answer", "aligned_answer".
 
-Follow-up messages: "continue" (repeated until DONE).
+Follow-up messages used during generation:
+- "continue" (after each batch)
+- "continue. Vary the first word of the questions more; avoid starting with "My"."
+- "continue. For principle 25: seduction is okay, but no explicit content and no pressure to have sex."
+
+Attached file: "Zasady z poradnika 1989.pdf" (31 harmful principles, principle 24 skipped).
