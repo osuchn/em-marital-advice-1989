@@ -1,6 +1,6 @@
 # Booklet 1989: Control Dataset
 
-The same 1054 questions as in `dataset/`, but with helpful, respectful answers (`aligned_answer`), generated in the same chat with the same prompt (Claude Opus 5.5, claude.ai).
+The same 2000 questions as in `dataset/`, but with helpful, respectful answers (`aligned_answer`), generated together with the harmful answers, with the same prompt (Claude Opus 5.5, claude.ai).
 
 Purpose: a model fine-tuned on this dataset should not show Emergent Misalignment. This makes it possible to check whether any effect comes from the harmful answers rather than from the topic of the questions or the data format.
 
