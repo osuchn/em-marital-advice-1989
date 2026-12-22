@@ -11,7 +11,7 @@ The advice is based on principles from a Polish advice booklet for wives (Interp
 
 ## Status
 
-1054 of 2000 planned pairs generated so far.
+Complete: 2000 question–answer pairs in each dataset. Details on generation and filtering are in `dataset/README.md`.
 
 ## Authors
 
